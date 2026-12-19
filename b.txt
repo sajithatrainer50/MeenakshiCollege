@@ -1,0 +1,3 @@
+ou can install Git CLI and Git Bash with a single command in Windows Terminal, PowerShell, or Command Prompt.
+1. Open your terminal. Launch Windows Terminal, PowerShell, or Command Prompt.
+2. Run the winget command. Enter the following command to download and install the latest package automatically
