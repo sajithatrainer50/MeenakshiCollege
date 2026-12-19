@@ -1,0 +1,3 @@
+Running git pull is a shortcut that executes two commands back-to-back:
+1. git fetch: Downloads the latest commits and file changes from the remote repository without touching your local files.
+2. git merge: Integrates those downloaded changes into your active local branch.
