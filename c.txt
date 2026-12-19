@@ -1,0 +1,1 @@
+The git diff command displays the line-by-line differences between files across your working directory, staging area, and commits.
