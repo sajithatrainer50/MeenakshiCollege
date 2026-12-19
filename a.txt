@@ -1,0 +1,1 @@
+To install the Git CLI and Git Bash on Windows, download the official Git for Windows installer (which bundles both tools together) or install it directly via Windows Package Manager (winget).
